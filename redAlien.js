@@ -54,7 +54,7 @@ class RedAlien {
       }
     }
   
-    // draws exposding alien ship animation
+    // draws exploding alien ship animation
     die() {
       push();
       translate(this.x, this.y);

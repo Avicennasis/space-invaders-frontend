@@ -53,7 +53,7 @@ class Alien {
       this.y += 10;
     }
   
-    // draws exposding alien ship animation
+    // draws exploding alien ship animation
     die() {
       push();
       translate(this.x, this.y);
